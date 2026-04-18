@@ -1,0 +1,1 @@
+# conversando-por-voz-com-o-ChatGPT-utilizando-Whisper-OpenAI-e-Python
